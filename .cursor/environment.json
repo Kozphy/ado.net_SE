@@ -1,0 +1,6 @@
+{
+  "name": "ado.net_se",
+  "user": "ubuntu",
+  "install": "bash .cursor/scripts/install.sh",
+  "start": "bash .cursor/scripts/start.sh"
+}
